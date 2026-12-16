@@ -1,0 +1,26 @@
+# Build system configuration
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nj-tree"
+version = "0.1.0"
+description = "Neighbor-Joining and UPGMA tree construction"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest", "biopython"]
+
+[project.scripts]
+njtree = "nj_tree.cli:main"
+
+[tool.setuptools]
+packages = ["nj_tree"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

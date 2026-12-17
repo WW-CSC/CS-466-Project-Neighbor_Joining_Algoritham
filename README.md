@@ -25,4 +25,4 @@ Distances above 5.0, or outside a correction's valid range, are capped at 5.0 an
 
     Test Results from my running are in the results folder
     https://www.drive5.com/bench/
-    was used to do testing on the bali tree
+    used the bali sets for testing

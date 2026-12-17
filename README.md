@@ -23,6 +23,6 @@ Distances above 5.0, or outside a correction's valid range, are capped at 5.0 an
 
 # Current testing 
 
-    only prelimnary test done
-    completed report will come tommorrow after all test are done and report is written
-    this was late being pushed due to finals prep
+    Test Results from my running are in the results folder
+    https://www.drive5.com/bench/
+    was used to do testing on the bali tree

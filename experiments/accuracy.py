@@ -14,7 +14,7 @@ from nj_tree.robinson_foulds import rf
 def accuracy(reps=20, seed=1):
     rng = np.random.default_rng(seed)
     base = dict(n=20, length=500, scale=0.15)
-    sweeps = {"n": [10, 20, 50, 100], "length": [100, 500, 2000],
+    sweeps = {"n": [10, 20, 50, 100, 200, 500], "length": [100, 500, 2000],
               "scale": [0.05, 0.15, 0.5]}
     print("varied,value,clock,nRF_NJ,nRF_UPGMA,capped_pairs")
     for key, values in sweeps.items():
